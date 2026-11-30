@@ -6,7 +6,7 @@ const resource = {
   title: "Graduate Support",
   summary: "Find resources for graduate students.",
   category: "graduate-support",
-  url: "https://www.txst.edu/",
+  link: "https://www.txst.edu/",
   lastChecked: "2026-11-08"
 };
 
@@ -43,7 +43,7 @@ test("creates a resource link with descriptive text", () => {
   const link = card.querySelector("a");
 
   expect(link).not.toBeNull();
-  expect(link.getAttribute("href")).toBe(resource.url);
+  expect(link.getAttribute("href")).toBe(resource.link);
   expect(link.textContent).toBe("Visit " + resource.title);
 });
 
